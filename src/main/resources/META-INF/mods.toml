@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="celestialstaff"
+version="2.0.0"
+displayName="Báculo Celestial / Celestial Staff"
+logoFile="logo.png"
+authors="Claude"
+description='''
+Báculo Celestial: rueda de hechizos (tecla L), 6 hechizos con círculos mágicos estilo anime,
+impact frames, maná, grimorios en cofres y crafteo con Vara Cromada y Corazón Marino Cristalizado.
+'''
+
+[[dependencies.celestialstaff]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.celestialstaff]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

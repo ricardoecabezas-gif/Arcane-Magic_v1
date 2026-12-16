@@ -1,0 +1,218 @@
+{
+  "earth_launch": {
+    "subtitle": "subtitles.celestialstaff.earth_launch",
+    "sounds": [
+      {
+        "name": "celestialstaff:earth_launch",
+        "stream": false
+      }
+    ]
+  },
+  "earth_rumble": {
+    "subtitle": "subtitles.celestialstaff.earth_rumble",
+    "sounds": [
+      {
+        "name": "celestialstaff:earth_rumble",
+        "stream": false
+      }
+    ]
+  },
+  "earth_spin": {
+    "subtitle": "subtitles.celestialstaff.earth_spin",
+    "sounds": [
+      {
+        "name": "celestialstaff:earth_spin",
+        "stream": false
+      }
+    ]
+  },
+  "fire_charge": {
+    "subtitle": "subtitles.celestialstaff.fire_charge",
+    "sounds": [
+      {
+        "name": "celestialstaff:fire_charge",
+        "stream": false
+      }
+    ]
+  },
+  "fire_explode": {
+    "subtitle": "subtitles.celestialstaff.fire_explode",
+    "sounds": [
+      {
+        "name": "celestialstaff:fire_explode",
+        "stream": false
+      }
+    ]
+  },
+  "fire_launch": {
+    "subtitle": "subtitles.celestialstaff.fire_launch",
+    "sounds": [
+      {
+        "name": "celestialstaff:fire_launch",
+        "stream": false
+      }
+    ]
+  },
+  "heal_cast": {
+    "subtitle": "subtitles.celestialstaff.heal_cast",
+    "sounds": [
+      {
+        "name": "celestialstaff:heal_cast",
+        "stream": false
+      }
+    ]
+  },
+  "ice_cast": {
+    "subtitle": "subtitles.celestialstaff.ice_cast",
+    "sounds": [
+      {
+        "name": "celestialstaff:ice_cast",
+        "stream": false
+      }
+    ]
+  },
+  "ice_shatter": {
+    "subtitle": "subtitles.celestialstaff.ice_shatter",
+    "sounds": [
+      {
+        "name": "celestialstaff:ice_shatter",
+        "stream": false
+      }
+    ]
+  },
+  "ice_spike": {
+    "subtitle": "subtitles.celestialstaff.ice_spike",
+    "sounds": [
+      {
+        "name": "celestialstaff:ice_spike",
+        "stream": false
+      }
+    ]
+  },
+  "impact_hit": {
+    "subtitle": "subtitles.celestialstaff.impact_hit",
+    "sounds": [
+      {
+        "name": "celestialstaff:impact_hit",
+        "stream": false
+      }
+    ]
+  },
+  "spell_deny": {
+    "subtitle": "subtitles.celestialstaff.spell_deny",
+    "sounds": [
+      {
+        "name": "celestialstaff:spell_deny",
+        "stream": false
+      }
+    ]
+  },
+  "spell_learn": {
+    "subtitle": "subtitles.celestialstaff.spell_learn",
+    "sounds": [
+      {
+        "name": "celestialstaff:spell_learn",
+        "stream": false
+      }
+    ]
+  },
+  "staff_blast": {
+    "subtitle": "subtitles.celestialstaff.staff_blast",
+    "sounds": [
+      {
+        "name": "celestialstaff:staff_blast",
+        "stream": true
+      }
+    ]
+  },
+  "staff_fizzle": {
+    "subtitle": "subtitles.celestialstaff.staff_fizzle",
+    "sounds": [
+      {
+        "name": "celestialstaff:staff_fizzle",
+        "stream": false
+      }
+    ]
+  },
+  "staff_hum": {
+    "subtitle": "subtitles.celestialstaff.staff_hum",
+    "sounds": [
+      {
+        "name": "celestialstaff:staff_hum",
+        "stream": false
+      }
+    ]
+  },
+  "staff_pulse": {
+    "subtitle": "subtitles.celestialstaff.staff_pulse",
+    "sounds": [
+      {
+        "name": "celestialstaff:staff_pulse",
+        "stream": false
+      }
+    ]
+  },
+  "staff_ready": {
+    "subtitle": "subtitles.celestialstaff.staff_ready",
+    "sounds": [
+      {
+        "name": "celestialstaff:staff_ready",
+        "stream": false
+      }
+    ]
+  },
+  "storm_charge": {
+    "subtitle": "subtitles.celestialstaff.storm_charge",
+    "sounds": [
+      {
+        "name": "celestialstaff:storm_charge",
+        "stream": false
+      }
+    ]
+  },
+  "storm_explosion": {
+    "subtitle": "subtitles.celestialstaff.storm_explosion",
+    "sounds": [
+      {
+        "name": "celestialstaff:storm_explosion",
+        "stream": true
+      }
+    ]
+  },
+  "storm_impact": {
+    "subtitle": "subtitles.celestialstaff.storm_impact",
+    "sounds": [
+      {
+        "name": "celestialstaff:storm_impact",
+        "stream": true
+      }
+    ]
+  },
+  "wheel_open": {
+    "subtitle": "subtitles.celestialstaff.wheel_open",
+    "sounds": [
+      {
+        "name": "celestialstaff:wheel_open",
+        "stream": false
+      }
+    ]
+  },
+  "wheel_select": {
+    "subtitle": "subtitles.celestialstaff.wheel_select",
+    "sounds": [
+      {
+        "name": "celestialstaff:wheel_select",
+        "stream": false
+      }
+    ]
+  },
+  "wheel_tick": {
+    "subtitle": "subtitles.celestialstaff.wheel_tick",
+    "sounds": [
+      {
+        "name": "celestialstaff:wheel_tick",
+        "stream": false
+      }
+    ]
+  }
+}
